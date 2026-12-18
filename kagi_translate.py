@@ -37,8 +37,7 @@ from html.parser import HTMLParser
 
 SITE = "https://translate.kagi.com"
 USER_AGENT = "kagi-translate-client/0.1 (+https://github.com/bevry-vibes/kagi-translate-client)"
-# The app's own fallback when its signing module did not initialise; the
-# server accepts it in place of the signed-request headers.
+# The app's own fallback when its signing module did not initialise; the server accepts it in place of the signed-request headers.
 SIGNING_FAIL = base64.b64encode(b"no_init_started").decode()
 
 
