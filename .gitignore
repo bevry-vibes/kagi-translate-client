@@ -65,3 +65,6 @@ docs/
 .venv/
 __pycache__/
 *.egg-info/
+# Documentation is tracked in this project
+!docs/
+!docs/**
